@@ -1,0 +1,10 @@
+# Demonstrating escape characters
+print("Student Informataion")
+print("---------------------")
+print("Name:\tFardin Arshad")
+print("Department:\tCST")
+print("Instirute:\tCox's Bazar Polytechnic Instuture")
+print("\tFavourite Quote")
+print("\" Practice make a man perfect.\"")
+print("\n\tFolder Location")
+print("D:\\FARDINARSHAD\\Python\\groupsprogramming")
